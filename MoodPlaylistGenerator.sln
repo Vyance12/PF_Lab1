@@ -1,9 +1,13 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36408.4 d17.14
+VisualStudioVersion = 17.14.36408.4
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MoodPlaylistGenerator", "MoodPlaylistGenerator.csproj", "{8D5F83DE-A29F-737B-BE4F-8D77763EB2AD}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MoodPlaylistGenerator", "MoodPlaylistGenerator.csproj", "{8D5F83DE-A29F-737B-BE4F-8D77763EB2AD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MoodPlaylistSQLiteRepository", "..\MoodPlaylistGnerator\MoodPlaylistSQLiteRepository.csproj", "{F54634B1-E530-4D8D-89F3-D9A4D2090585}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MoodPlaylistSQLite Services", "..\SQLiteServices\MoodPlaylistSQLite Services.csproj", "{8DD6F75B-A018-46D4-BBFF-303D967F148C}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +19,14 @@ Global
 		{8D5F83DE-A29F-737B-BE4F-8D77763EB2AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{8D5F83DE-A29F-737B-BE4F-8D77763EB2AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{8D5F83DE-A29F-737B-BE4F-8D77763EB2AD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F54634B1-E530-4D8D-89F3-D9A4D2090585}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F54634B1-E530-4D8D-89F3-D9A4D2090585}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F54634B1-E530-4D8D-89F3-D9A4D2090585}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F54634B1-E530-4D8D-89F3-D9A4D2090585}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8DD6F75B-A018-46D4-BBFF-303D967F148C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8DD6F75B-A018-46D4-BBFF-303D967F148C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8DD6F75B-A018-46D4-BBFF-303D967F148C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8DD6F75B-A018-46D4-BBFF-303D967F148C}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
